@@ -4032,7 +4032,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.0/10</value>
+      <value>6.0</value>
     </star-rating>
   </programme>
   <programme start="20270101132000 +0000" stop="20270101135500 +0000" channel="La 1 Baleares">
@@ -4776,7 +4776,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.0/10</value>
+      <value>6.0</value>
     </star-rating>
   </programme>
   <programme start="20270104132000 +0000" stop="20270104135500 +0000" channel="La 1 Baleares">
@@ -5062,7 +5062,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.0/10</value>
+      <value>6.0</value>
     </star-rating>
   </programme>
   <programme start="20270105132000 +0000" stop="20270105135500 +0000" channel="La 1 Baleares">
@@ -5277,7 +5277,7 @@
   </programme>
   <programme start="20270101125500 +0000" stop="20270101132000 +0000" channel="La 1 Tirillas">
     <title lang="es">Informativo territorial</title>
-    <desc>Información,Informativo | 2023 | TP | *6.0/10
+    <desc>Informativo | 2023 | TP | *6.0
 · Espacio de emisión del informativo de cada centro territorial de TVE.</desc>
     <date>2023</date>
     <category lang="es">Información, Informativo</category>
@@ -5287,7 +5287,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.0/10</value>
+      <value>6.0</value>
     </star-rating>
   </programme>
   <programme start="20270101132000 +0000" stop="20270101135500 +0000" channel="La 1 Tirillas">
@@ -6023,7 +6023,7 @@
   </programme>
   <programme start="20270104125500 +0000" stop="20270104132000 +0000" channel="La 1 Tirillas">
     <title lang="es">Informativo territorial</title>
-    <desc>Información,Informativo | 2023 | TP | *6.0/10
+    <desc>Informativo | 2023 | TP | *6.0
 · Espacio de emisión del informativo de cada centro territorial de TVE.</desc>
     <date>2023</date>
     <category lang="es">Información, Informativo</category>
@@ -6033,7 +6033,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.0/10</value>
+      <value>6.0</value>
     </star-rating>
   </programme>
   <programme start="20270104132000 +0000" stop="20270104135500 +0000" channel="La 1 Tirillas">
@@ -6311,7 +6311,7 @@
   </programme>
   <programme start="20270105125500 +0000" stop="20270105132000 +0000" channel="La 1 Tirillas">
     <title lang="es">Informativo territorial</title>
-    <desc>Información,Informativo | 2023 | TP | *6.0/10
+    <desc>Informativo | 2023 | TP | *6.0
 · Espacio de emisión del informativo de cada centro territorial de TVE.</desc>
     <date>2023</date>
     <category lang="es">Información, Informativo</category>
@@ -6321,7 +6321,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.0/10</value>
+      <value>6.0</value>
     </star-rating>
   </programme>
   <programme start="20270105132000 +0000" stop="20270105135500 +0000" channel="La 1 Tirillas">
